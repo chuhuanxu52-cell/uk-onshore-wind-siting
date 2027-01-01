@@ -1,0 +1,7 @@
+case,code,score_order,reserved_from_B,positive_NPV_required_for_additions,recommended
+Baseline,B,Maklad,0,False,False
+Wind-led,T,Tunalı,0,False,False
+13+7,P,Tunalı,13,False,False
+11+9,L,Tunalı,11,True,False
+Maklad screen,G,Maklad,0,True,False
+Wind screen,F,Tunalı,0,True,True

@@ -11,7 +11,7 @@
 from pathlib import Path
 import pandas as pd
 
-# Open the project folder and use Python 3.11.
+# Run from the assignment folder with the esda kernel.
 folder = Path.cwd()
 if "__file__" in globals():
     folder = Path(__file__).resolve().parent
@@ -295,8 +295,8 @@ fig.text(0.065, 0.019, "Contains OS data © Crown copyright and database right 2
 
 output = folder / "outputs"
 output.mkdir(exist_ok=True)
-(output / "Figures").mkdir(exist_ok=True)
-map_file = output / "Figures" / "Figure_1_UK_onshore_wind.png"
+(output / "Report_figures").mkdir(exist_ok=True)
+map_file = output / "Report_figures" / "Figure_1_UK_onshore_wind.png"
 fig.savefig(map_file, dpi=300, facecolor="white")
 print("\nSaved:", map_file.relative_to(folder))
 if "__file__" not in globals():
@@ -338,7 +338,7 @@ gdf["tooltip"] = same_place["label"].transform("<hr>".join)
 
 
 # %% 18. add one map layer for each project stage
-m = folium.Map(location=[54.5, -3], zoom_start=6, tiles="OpenStreetMap",
+m = folium.Map(location=[54.5, -3], zoom_start=6, tiles="CartoDB positron",
                control_scale=True)
 for stage in draw_order:
     color = color_map[stage]
@@ -602,7 +602,7 @@ fig2.text(0.05, 0.015, "Contains OS data © Crown copyright and database right 2
 
 output = folder / "outputs"
 output.mkdir(exist_ok=True)
-density_file = output / "Figures" / "Figure_2_UK_wind_density.png"
+density_file = output / "Report_figures" / "Figure_2_UK_wind_density.png"
 fig2.savefig(density_file, dpi=300, facecolor="white")
 print("\nSaved:", density_file.relative_to(folder))
 
@@ -675,7 +675,7 @@ peak_table = pd.DataFrame(records, columns=[
     "UK_mapped_under_construction", "UK_mapped_awaiting_construction",
     "share_of_UK_mapped_operational_pct", "share_of_UK_mapped_under_construction_pct"])
 peak_table = peak_table.sort_values(["technology", "cell_side_km"], ascending=False)
-peak_file = output / "Figures" / "Figure_2_peak_check.csv"
+peak_file = output / "Report_figures" / "Figure_2_peak_check.csv"
 peak_table.to_csv(peak_file, index=False, lineterminator="\r\n")
 print(peak_table.iloc[:, :6].to_string(index=False))
 print("Saved:", peak_file.relative_to(folder))
@@ -728,7 +728,7 @@ from urllib.request import urlretrieve
 
 data = folder / "datasets"
 base_file = data / "UK_land_inputs_100m.tif"
-report = output / "Figures"
+report = output / "Report_figures"
 report.mkdir(exist_ok=True)
 crs = "EPSG:3035"       # Equal-area grid for the UK
 step = 100              # Metres per side

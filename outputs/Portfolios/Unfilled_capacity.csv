@@ -1,0 +1,7 @@
+test,rule,last_rank_checked,pool_positive,positive_blocked,sites,MW,missing_MW
+Loss 14%,L,4501,44,26,18,9000,1000
+Loss 14%,F,4501,44,26,18,9000,1000
+CF minus 7 pp,L,4501,30,18,12,6000,4000
+CF minus 7 pp,F,4501,30,18,12,6000,4000
+CF minus 9 pp,L,4501,21,13,8,4000,6000
+CF minus 9 pp,F,4501,21,13,8,4000,6000
