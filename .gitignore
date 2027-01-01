@@ -12,3 +12,10 @@ __pycache__/
 *.log
 *.bak
 *.zip
+
+# Keep the report figures and final table. Both programs rebuild the other files.
+/outputs/*
+!/outputs/Figures/
+!/outputs/Selected_20_onshore_sites.csv
+/outputs/Figures/*
+!/outputs/Figures/*.png
