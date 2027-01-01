@@ -1,12 +1,11 @@
 # %% 1. Open the data file
-# Study copy 11. Keep the datasets folder beside this file.
-# This review copy includes AI-assisted code and study notes.
-# OpenAI Codex helped write and check the code, results, figures and notes.
-# Use this copy for study. Write the assessed code independently.
+# Where could the UK add 10 GW of onshore wind?
+# BENV0093 · Assessment 2
+# OpenAI Codex assisted with research, drafting, code, analysis, figures and checks.
+# Write assessed code independently. Keep the datasets folder beside this file.
 # A1 to L1 show how the figures in the notes are calculated.
 # Notes refer to the supplied data and do not update if the data change.
 # Unprefixed site numbers up to O5 refer to B unless labelled otherwise. Figure 5 uses F.
-# BENV0093 Assignment 2. UK onshore wind siting and financial appraisal.
 # Renewable Energy Planning Database (DESNZ, 2026d). The October release contains Q3 data.
 # https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract
 from pathlib import Path

@@ -1,6 +1,6 @@
 # Where could the UK add 10 GW of onshore wind?
 
-**BENV0093 · Spatial Analysis of Energy Data · Study version 11**
+**BENV0093 · Assessment 2**
 
 [Open the executed notebook](UK_Onshore_Wind_Review_v11.ipynb)  ·  [Read the Python script](UK_Onshore_Wind_Review_v11.py)  ·  [Find the data](datasets/)  ·  [View the figures](outputs/Report_figures/)  ·  [Check data sources](DATA_SOURCES.md)
 
@@ -71,4 +71,4 @@ B and T follow Maklad and Tunalı weights respectively. G and F apply the same r
 
 [Data sources and reuse terms](DATA_SOURCES.md) cover the inputs and maps. The [file checksums](SHA256SUMS.txt) refer to this copy before a rerun. The interactive map generates fresh internal IDs on each run.
 
-This study copy was developed with OpenAI Codex assistance in research, drafting, coding, visualisation and checks. It contains no coursework document, cover page or candidate code.
+OpenAI Codex assisted with research, drafting, code, analysis, figures and checks. This repository excludes the report, title page and candidate code.
