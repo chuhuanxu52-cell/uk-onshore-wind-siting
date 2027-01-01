@@ -1,0 +1,4 @@
+* -text
+*.ipynb linguist-generated=false
+*.html linguist-generated=true
+*.geojson linguist-generated=true

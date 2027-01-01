@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "F_points",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"ID":"F01","district":"East Lothian","area_id":"5250-3850-2","capacity_MW":500,"NPV_GBP":477523489.69687986,"group":"Survey first"},"geometry":{"type":"Point","coordinates":[-2.518675559459692,55.927399019729279]}},
+{"type":"Feature","properties":{"ID":"F02","district":"Aberdeenshire","area_id":"3350-4450-1","capacity_MW":500,"NPV_GBP":325054803.90097618,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-2.090076920030424,57.648065024723529]}},
+{"type":"Feature","properties":{"ID":"F03","district":"Mid and East Antrim","area_id":"6100-1550-1","capacity_MW":500,"NPV_GBP":156290521.40603185,"group":"Survey first"},"geometry":{"type":"Point","coordinates":[-5.83984656586718,54.771683727283921]}},
+{"type":"Feature","properties":{"ID":"F04","district":"Isle of Anglesey","area_id":"7800-2100-1","capacity_MW":500,"NPV_GBP":210989114.85290146,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-4.434800959471914,53.356658655096162]}},
+{"type":"Feature","properties":{"ID":"F05","district":"Highland","area_id":"2200-3900-1","capacity_MW":500,"NPV_GBP":204053404.7926631,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-3.36880936790531,58.579727468271081]}},
+{"type":"Feature","properties":{"ID":"F06","district":"Mid and East Antrim","area_id":"5950-1500-1","capacity_MW":500,"NPV_GBP":337611917.12323403,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-5.940025788511919,54.882701694936344]}},
+{"type":"Feature","properties":{"ID":"F07","district":"Antrim and Newtownabbey","area_id":"6200-1400-1","capacity_MW":500,"NPV_GBP":36312112.826598167,"group":"Also in B"},"geometry":{"type":"Point","coordinates":[-6.049736475772248,54.645237195334801]}},
+{"type":"Feature","properties":{"ID":"F08","district":"East Lothian","area_id":"5300-3700-1","capacity_MW":500,"NPV_GBP":193078966.50498509,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-2.734837864367538,55.842045103070404]}},
+{"type":"Feature","properties":{"ID":"F09","district":"Causeway Coast and Glens","area_id":"5650-850-2","capacity_MW":500,"NPV_GBP":21794932.008044004,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-7.040083571228498,55.00217604379511]}},
+{"type":"Feature","properties":{"ID":"F10","district":"Mid Ulster","area_id":"5850-900-4","capacity_MW":500,"NPV_GBP":272929905.70236254,"group":"Survey first"},"geometry":{"type":"Point","coordinates":[-6.851525122369244,54.828299905653999]}},
+{"type":"Feature","properties":{"ID":"F11","district":"Gwynedd","area_id":"8200-2100-1","capacity_MW":500,"NPV_GBP":29454768.735085726,"group":"Also in B"},"geometry":{"type":"Point","coordinates":[-4.313110848153141,53.006604714470527]}},
+{"type":"Feature","properties":{"ID":"F12","district":"Gwynedd","area_id":"8300-1850-1","capacity_MW":500,"NPV_GBP":473038905.23489904,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-4.621584141134488,52.861149879331641]}},
+{"type":"Feature","properties":{"ID":"F13","district":"Fife","area_id":"4800-3800-2","capacity_MW":500,"NPV_GBP":77156883.961152554,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-2.743547742441888,56.274152833610557]}},
+{"type":"Feature","properties":{"ID":"F14","district":"Dumfries and Galloway","area_id":"6000-2050-1","capacity_MW":500,"NPV_GBP":437545696.42082024,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-5.095343698599248,54.930280770978783]}},
+{"type":"Feature","properties":{"ID":"F15","district":"Causeway Coast and Glens","area_id":"5600-1050-2","capacity_MW":500,"NPV_GBP":58761037.913750648,"group":"Also in B"},"geometry":{"type":"Point","coordinates":[-6.731364629056493,55.088645271722854]}},
+{"type":"Feature","properties":{"ID":"F16","district":"Aberdeenshire","area_id":"3350-4300-1","capacity_MW":500,"NPV_GBP":250902494.71051741,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-2.344881020150421,57.631721907030588]}},
+{"type":"Feature","properties":{"ID":"F17","district":"Causeway Coast and Glens","area_id":"5750-1000-1","capacity_MW":500,"NPV_GBP":30824039.566027164,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-6.74196068449073,54.961100080905645]}},
+{"type":"Feature","properties":{"ID":"F18","district":"Aberdeenshire","area_id":"3300-4100-1","capacity_MW":500,"NPV_GBP":49953375.592662811,"group":"Also in B"},"geometry":{"type":"Point","coordinates":[-2.68196008334767,57.641625837857276]}},
+{"type":"Feature","properties":{"ID":"F19","district":"Dumfries and Galloway","area_id":"6150-2100-1","capacity_MW":500,"NPV_GBP":309441582.03287721,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-4.988560810447655,54.833362671513903]}},
+{"type":"Feature","properties":{"ID":"F20","district":"Isle of Anglesey","area_id":"7950-2050-1","capacity_MW":500,"NPV_GBP":81171800.537125111,"group":"Outside B"},"geometry":{"type":"Point","coordinates":[-4.429709861732199,53.238424851479145]}}
+]
+}

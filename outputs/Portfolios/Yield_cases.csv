@@ -1,0 +1,10 @@
+test,rate,loss_pct,cf_points,source
+Base,0.076,0.0,0.0,Course curve
+High rate,0.089,0.0,0.0,DESNZ I40
+Loss 2%,0.076,2.0,0.0,Arup low
+Loss 5%,0.076,5.0,0.0,Own check
+Loss 9%,0.076,9.0,0.0,Arup mean
+Loss 10%,0.076,10.0,0.0,Own check
+Loss 14%,0.076,14.0,0.0,Arup high
+CF minus 7 pp,0.076,0.0,7.0,DESNZ p. 20
+CF minus 9 pp,0.076,0.0,9.0,DESNZ p. 20
