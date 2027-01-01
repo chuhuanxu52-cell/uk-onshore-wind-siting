@@ -4,7 +4,7 @@
 
 This study identifies 20 potential sites for 500 MW wind farms. The final table lists the sites recommended for survey (F).
 
-[Download ZIP](https://github.com/chuhuanxu52-cell/uk-onshore-wind-siting/archive/refs/heads/main.zip) · [20 sites (CSV)](outputs/Selected_20_onshore_sites.csv) · [15 figures](outputs/Figures/) · [Data and sources](datasets/)
+[Download ZIP](https://github.com/chuhuanxu52-cell/uk-onshore-wind-siting/archive/refs/heads/report-links.zip) · [20 sites (CSV)](outputs/Selected_20_onshore_sites.csv) · [15 figures](outputs/Figures/) · [Data and sources](datasets/)
 
 ## Run the analysis
 
