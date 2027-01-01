@@ -18,5 +18,3 @@ python Wind_Farm_Analysis.py
 For Jupyter, install the same requirements and select **Run All** in [the notebook](Wind_Farm_Analysis.ipynb) instead of running [the script](Wind_Farm_Analysis.py).
 
 Both versions use the included data and recreate the figures, site table and intermediate files in `outputs/`. Only the optional interactive map needs internet access after installation.
-
-OpenAI Codex assisted with research, drafting, code, analysis, figures and checks.
