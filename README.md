@@ -8,14 +8,14 @@ This study identifies 20 potential sites for 500 MW wind farms. The final table 
 
 ## Run the analysis
 
-Extract the ZIP and open a terminal in the project folder. Use a fresh **Python 3.11** environment.
+Extract the ZIP and open a terminal in the project folder. Run [the script](Wind_Farm_Analysis.py) with the following commands.
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install geopandas matplotlib folium rioxarray scipy netCDF4
 python Wind_Farm_Analysis.py
 ```
 
-For Jupyter, install the same requirements and select **Run All** in [the notebook](Wind_Farm_Analysis.ipynb) instead of running [the script](Wind_Farm_Analysis.py).
+In Jupyter, open [the notebook](Wind_Farm_Analysis.ipynb) in the same environment and select **Run All**.
 
 The saved notebook uses the full REPD table (53 columns). This download includes the eight columns used in the analysis. Both inputs yield the same 20 sites and 15 figures.
 
