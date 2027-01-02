@@ -4557,10 +4557,14 @@ country_test["Change"] = country_test.Tunali - country_test.Maklad
 print(country_test.to_string())
 assert country_test.Change.sum() == 0
 
+# Use the B and T overlap from step 60e and check it against M1.
+bt_land_pct = scenarios.loc["Tunali", "share_main_land_pct"]
+assert np.isclose(bt_land_pct, land_check.set_index("test").loc["Tunalı weights", "land_pct"])
+
 figB = plt.figure(figsize=(11, 7.4))
 figB.text(0.032, 0.934, "How the weights change the 20 locations", fontsize=20, weight="bold", color=ink)
 figB.text(0.032, 0.878, f"The two lists share {overlap(t_chosen)} exact patches and "
-          f"{shared_km2 / main_km2:.1%} of the baseline area. Each list totals 10 GW.", fontsize=12, color=muted)
+          f"{bt_land_pct:.1f}% of the baseline area. Each list totals 10 GW.", fontsize=12, color=muted)
 both_colour = "#005966"
 one_colour = "#BF5125"
 for i, (label, sites, rank) in enumerate([("B   Maklad", chosen, "tunali_rank"),
